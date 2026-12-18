@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Oltrix — oltrix.tech
+   Oltrix - oltrix.tech
    Small, dependency-free interactions.
    ========================================================================== */
 
@@ -146,13 +146,13 @@
       var type = String(data.get("type") || "").trim();
       var message = String(data.get("message") || "").trim();
 
-      var subject = "[Project enquiry] " + type + " — " + name;
+      var subject = "[Project enquiry] " + type + " - " + name;
       var body = [
         "Hi Oltrix,",
         "",
         message,
         "",
-        "—",
+        "-",
         "Name: " + name,
         "Email: " + email,
         "Service: " + type

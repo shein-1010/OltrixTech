@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Oltrix — oltrix.tech
+   Oltrix - oltrix.tech
    Design tokens, layout and components. No build step required.
    ========================================================================== */
 
@@ -1022,6 +1022,150 @@ ol {
   letter-spacing: 0.04em;
   color: var(--muted-2);
   white-space: nowrap;
+}
+
+/* ---------- Featured service: Online internship ---------- */
+
+.service-card-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 52px);
+  padding: clamp(24px, 3vw, 36px);
+  border-color: rgba(200, 255, 77, 0.24);
+  background:
+    radial-gradient(560px 300px at 0% 0%, rgba(200, 255, 77, 0.1), transparent 70%),
+    linear-gradient(120deg, rgba(200, 255, 77, 0.06), rgba(255, 255, 255, 0.015) 55%);
+}
+
+.service-card-featured:hover {
+  border-color: rgba(200, 255, 77, 0.45);
+}
+
+.service-card-featured::after {
+  display: none;
+}
+
+.sf-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.sf-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding-right: 44px;
+}
+
+.sf-top .card-icon {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0;
+}
+
+.sf-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid rgba(200, 255, 77, 0.3);
+  border-radius: 999px;
+  background: rgba(200, 255, 77, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lime);
+  white-space: nowrap;
+}
+
+.sf-badge .pulse-dot {
+  width: 6px;
+  height: 6px;
+  box-shadow: 0 0 0 3px rgba(200, 255, 77, 0.16);
+}
+
+.service-card.service-card-featured h3 {
+  margin-top: 20px;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  letter-spacing: -0.025em;
+}
+
+.service-card p.sf-lead {
+  flex-grow: 0;
+  max-width: 520px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.service-card-featured .card-tags {
+  margin-top: 20px;
+}
+
+.sf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin-top: 24px;
+}
+
+.sf-note {
+  font-size: 0.78rem;
+  color: var(--muted-2);
+}
+
+.sf-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  min-width: 0;
+  list-style: none;
+}
+
+.sf-step {
+  padding: 16px 16px 15px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(6, 7, 10, 0.42);
+  transition:
+    border-color 0.25s,
+    transform 0.3s var(--ease);
+}
+
+.sf-step:hover {
+  border-color: rgba(200, 255, 77, 0.3);
+  transform: translateY(-2px);
+}
+
+.sf-step-num {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  color: var(--lime);
+}
+
+.service-card .sf-step h4 {
+  margin-top: 9px;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+}
+
+.service-card .sf-step p {
+  flex-grow: 0;
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
 }
 
 /* ---------- Products ---------- */
@@ -2455,6 +2599,10 @@ a.contact-item:hover {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .service-card-featured {
+    grid-template-columns: 1fr;
+  }
+
   .steps {
     grid-template-columns: repeat(2, 1fr);
     row-gap: 36px;
@@ -2578,6 +2726,10 @@ a.contact-item:hover {
   }
 
   .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-steps {
     grid-template-columns: 1fr;
   }
 
